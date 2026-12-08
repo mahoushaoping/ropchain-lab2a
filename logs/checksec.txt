@@ -1,4 +1,4 @@
-===== 01_ret2text/ret2text =====
+===== challenges/01_ret2text/ret2text =====
 [*] '/work/exp2a/challenges/01_ret2text/ret2text'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -8,7 +8,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 02_ret2shellcode/ret2shellcode =====
+===== challenges/02_ret2shellcode/ret2shellcode =====
 [*] '/work/exp2a/challenges/02_ret2shellcode/ret2shellcode'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -20,7 +20,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 03_ret2syscall/ret2syscall =====
+===== challenges/03_ret2syscall/ret2syscall =====
 [*] '/work/exp2a/challenges/03_ret2syscall/ret2syscall'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -30,7 +30,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 04_ret2libc1/ret2libc1 =====
+===== challenges/04_ret2libc1/ret2libc1 =====
 [*] '/work/exp2a/challenges/04_ret2libc1/ret2libc1'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -40,7 +40,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 05_ret2libc2/ret2libc2 =====
+===== challenges/05_ret2libc2/ret2libc2 =====
 [*] '/work/exp2a/challenges/05_ret2libc2/ret2libc2'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -50,7 +50,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 06_ret2libc3/ret2libc3 =====
+===== challenges/06_ret2libc3/ret2libc3 =====
 [*] '/work/exp2a/challenges/06_ret2libc3/ret2libc3'
     Arch:       i386-32-little
     RELRO:      Partial RELRO
@@ -60,7 +60,7 @@
     Stripped:   No
     Debuginfo:  Yes
 
-===== 07_medium_ret2csu/level5 =====
+===== challenges/07_medium_ret2csu/level5 =====
 [*] '/work/exp2a/challenges/07_medium_ret2csu/level5'
     Arch:       amd64-64-little
     RELRO:      Partial RELRO

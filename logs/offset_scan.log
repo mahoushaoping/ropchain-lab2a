@@ -1,0 +1,9 @@
+challenge                          bits           offset of the return address
+01_ret2text/ret2text               i386           0x70
+02_ret2shellcode/ret2shellcode     i386           0x70
+03_ret2syscall/ret2syscall         i386           0x70
+04_ret2libc1/ret2libc1             i386           0x70
+05_ret2libc2/ret2libc2             i386           0x70
+06_ret2libc3/ret2libc3             i386           0x70
+07_medium_ret2csu/level5           x86-64         0x88
+02_ret2shellcode, 2nd frame        i386           0x68

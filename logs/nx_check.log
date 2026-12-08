@@ -1,0 +1,4 @@
+[1] int3 at buf2, classroom payload          : exit status -11  (SIGSEGV)
+    -> the page of buf2 is NOT executable
+[2] int3 at buf2 after mprotect(page, RWX)   : exit status -5   (SIGTRAP)
+    -> the int3 was executed
