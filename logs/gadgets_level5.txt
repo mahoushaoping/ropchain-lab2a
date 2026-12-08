@@ -1,0 +1,97 @@
+$ ROPgadget --binary challenges/07_medium_ret2csu/level5
+Gadgets information
+============================================================
+0x00000000004004c2 : adc byte ptr [rax], ah ; jmp rax
+0x00000000004004c1 : adc byte ptr [rax], spl ; jmp rax
+0x00000000004004be : adc dword ptr [rbp - 0x41], ebx ; adc byte ptr [rax], spl ; jmp rax
+0x0000000000400457 : add al, byte ptr [rax] ; add byte ptr [rax], al ; jmp 0x400420
+0x000000000040057e : add al, ch ; mov esp, 0x90fffffe ; leave ; ret
+0x000000000040062f : add bl, dh ; ret
+0x000000000040062d : add byte ptr [rax], al ; add bl, dh ; ret
+0x000000000040062b : add byte ptr [rax], al ; add byte ptr [rax], al ; add bl, dh ; ret
+0x0000000000400437 : add byte ptr [rax], al ; add byte ptr [rax], al ; jmp 0x400420
+0x00000000004005b5 : add byte ptr [rax], al ; add byte ptr [rax], al ; leave ; ret
+0x00000000004004cc : add byte ptr [rax], al ; add byte ptr [rax], al ; pop rbp ; ret
+0x000000000040062c : add byte ptr [rax], al ; add byte ptr [rax], al ; repz ret
+0x00000000004005b6 : add byte ptr [rax], al ; add cl, cl ; ret
+0x0000000000400413 : add byte ptr [rax], al ; add rsp, 8 ; ret
+0x0000000000400439 : add byte ptr [rax], al ; jmp 0x400420
+0x00000000004005b7 : add byte ptr [rax], al ; leave ; ret
+0x00000000004004ce : add byte ptr [rax], al ; pop rbp ; ret
+0x000000000040062e : add byte ptr [rax], al ; repz ret
+0x0000000000400548 : add byte ptr [rbp + 5], dh ; jmp 0x4004e0
+0x0000000000400538 : add byte ptr [rcx], al ; repz ret
+0x00000000004005b8 : add cl, cl ; ret
+0x0000000000400610 : add dword ptr [rax + 0x39], ecx ; jmp 0x40068a
+0x0000000000400447 : add dword ptr [rax], eax ; add byte ptr [rax], al ; jmp 0x400420
+0x0000000000400534 : add eax, 0x200b06 ; add ebx, esi ; ret
+0x0000000000400539 : add ebx, esi ; ret
+0x0000000000400416 : add esp, 8 ; ret
+0x0000000000400415 : add rsp, 8 ; ret
+0x0000000000400537 : and byte ptr [rax], al ; add ebx, esi ; ret
+0x0000000000400434 : and byte ptr [rax], al ; push 0 ; jmp 0x400420
+0x0000000000400444 : and byte ptr [rax], al ; push 1 ; jmp 0x400420
+0x0000000000400454 : and byte ptr [rax], al ; push 2 ; jmp 0x400420
+0x0000000000400583 : call qword ptr [rax + 0x4855c3c9]
+0x0000000000400565 : call qword ptr [rbp + 0x48]
+0x000000000040055e : call rax
+0x0000000000400546 : cmp dword ptr [rdi], 0 ; jne 0x400550 ; jmp 0x4004e0
+0x0000000000400545 : cmp qword ptr [rdi], 0 ; jne 0x400550 ; jmp 0x4004e0
+0x0000000000400442 : fimul dword ptr [rbx] ; and byte ptr [rax], al ; push 1 ; jmp 0x400420
+0x000000000040060c : fmul qword ptr [rax - 0x7d] ; ret
+0x0000000000400559 : int1 ; push rbp ; mov rbp, rsp ; call rax
+0x00000000004004bd : je 0x4004d0 ; pop rbp ; mov edi, 0x601040 ; jmp rax
+0x000000000040050b : je 0x400518 ; pop rbp ; mov edi, 0x601040 ; jmp rax
+0x0000000000400558 : je 0x40054b ; push rbp ; mov rbp, rsp ; call rax
+0x000000000040043b : jmp 0x400420
+0x000000000040054b : jmp 0x4004e0
+0x0000000000400613 : jmp 0x40068a
+0x000000000040074b : jmp qword ptr [rbp]
+0x000000000040070b : jmp qword ptr [rcx]
+0x00000000004004c5 : jmp rax
+0x0000000000400549 : jne 0x400550 ; jmp 0x4004e0
+0x0000000000400585 : leave ; ret
+0x0000000000400432 : loop 0x40043f ; and byte ptr [rax], al ; push 0 ; jmp 0x400420
+0x0000000000400533 : mov byte ptr [rip + 0x200b06], 1 ; repz ret
+0x00000000004005b4 : mov eax, 0 ; leave ; ret
+0x000000000040055c : mov ebp, esp ; call rax
+0x00000000004004c0 : mov edi, 0x601040 ; jmp rax
+0x0000000000400580 : mov esp, 0x90fffffe ; leave ; ret
+0x000000000040055b : mov rbp, rsp ; call rax
+0x0000000000400584 : nop ; leave ; ret
+0x00000000004004c8 : nop dword ptr [rax + rax] ; pop rbp ; ret
+0x0000000000400628 : nop dword ptr [rax + rax] ; repz ret
+0x0000000000400515 : nop dword ptr [rax] ; pop rbp ; ret
+0x000000000040050c : or ebx, dword ptr [rbp - 0x41] ; adc byte ptr [rax], spl ; jmp rax
+0x0000000000400536 : or esp, dword ptr [rax] ; add byte ptr [rcx], al ; repz ret
+0x000000000040061c : pop r12 ; pop r13 ; pop r14 ; pop r15 ; ret
+0x000000000040061e : pop r13 ; pop r14 ; pop r15 ; ret
+0x0000000000400620 : pop r14 ; pop r15 ; ret
+0x0000000000400622 : pop r15 ; ret
+0x0000000000400560 : pop rbp ; jmp 0x4004e0
+0x0000000000400532 : pop rbp ; mov byte ptr [rip + 0x200b06], 1 ; repz ret
+0x00000000004004bf : pop rbp ; mov edi, 0x601040 ; jmp rax
+0x000000000040061b : pop rbp ; pop r12 ; pop r13 ; pop r14 ; pop r15 ; ret
+0x000000000040061f : pop rbp ; pop r14 ; pop r15 ; ret
+0x00000000004004d0 : pop rbp ; ret
+0x0000000000400623 : pop rdi ; ret
+0x0000000000400621 : pop rsi ; pop r15 ; ret
+0x000000000040061d : pop rsp ; pop r13 ; pop r14 ; pop r15 ; ret
+0x0000000000400436 : push 0 ; jmp 0x400420
+0x0000000000400446 : push 1 ; jmp 0x400420
+0x0000000000400456 : push 2 ; jmp 0x400420
+0x000000000040055a : push rbp ; mov rbp, rsp ; call rax
+0x000000000040053a : repz ret
+0x0000000000400419 : ret
+0x0000000000400452 : ror byte ptr [rbx], cl ; and byte ptr [rax], al ; push 2 ; jmp 0x400420
+0x000000000040050a : sal byte ptr [rbx + rcx + 0x5d], 0xbf ; adc byte ptr [rax], spl ; jmp rax
+0x00000000004004bc : sal byte ptr [rcx + rdx + 0x5d], 0xbf ; adc byte ptr [rax], spl ; jmp rax
+0x0000000000400557 : sal byte ptr [rcx + rsi*8 + 0x55], 0x48 ; mov ebp, esp ; call rax
+0x0000000000400635 : sub esp, 8 ; add rsp, 8 ; ret
+0x0000000000400634 : sub rsp, 8 ; add rsp, 8 ; ret
+0x00000000004004ca : test byte ptr [rax], al ; add byte ptr [rax], al ; add byte ptr [rax], al ; pop rbp ; ret
+0x000000000040062a : test byte ptr [rax], al ; add byte ptr [rax], al ; add byte ptr [rax], al ; repz ret
+0x0000000000400556 : test eax, eax ; je 0x40054b ; push rbp ; mov rbp, rsp ; call rax
+0x0000000000400555 : test rax, rax ; je 0x40054b ; push rbp ; mov rbp, rsp ; call rax
+
+Unique gadgets found: 92

