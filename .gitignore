@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 *.core
 core
+# 报告源文件含姓名与学号，只放在提交包里
+report/
