@@ -1,0 +1,17 @@
+[x] Starting local process '/work/exp2a/challenges/04_ret2libc1/ret2libc1'
+[+] Starting local process '/work/exp2a/challenges/04_ret2libc1/ret2libc1': pid 7584
+[*] payload length = 0x7c
+[x] Receiving all data
+[x] Receiving all data: 1B
+[x] Receiving all data: 7B
+[x] Receiving all data: 46B
+[x] Receiving all data: 67B
+[x] Receiving all data: 134B
+[*] Process '/work/exp2a/challenges/04_ret2libc1/ret2libc1' stopped with exit code -11 (SIGSEGV) (pid 7584)
+[+] Receiving all data: Done (134B)
+
+PWNED
+uid=0(root) gid=0(root) groups=0(root)
+/work/exp2a/exploits
+qemu: uncaught target signal 11 (Segmentation fault) - core dumped
+
