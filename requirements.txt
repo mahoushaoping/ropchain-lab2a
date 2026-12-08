@@ -1,0 +1,3 @@
+# exploit 只依赖 pwntools；在题目容器（Ubuntu 22.04、glibc 2.35）中运行。
+# 另需系统工具：checksec（随 pwntools 安装）、ROPgadget、binutils（objdump、readelf）。
+pwntools==4.15.1
