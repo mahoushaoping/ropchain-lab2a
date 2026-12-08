@@ -1,0 +1,21 @@
+[x] Starting local process '/work/exp2a/challenges/06_ret2libc3/ret2libc3'
+[+] Starting local process '/work/exp2a/challenges/06_ret2libc3/ret2libc3': pid 7602
+[*] stage 1 payload length = 0x7c
+[*] __libc_start_main = 0x40866560
+[*] libc base         = 0x40845000
+[*] system            = 0x4088d180
+[*] '/bin/sh'         = 0x40a020d5
+[*] stage 2 payload length = 0x7c
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 6B
+[x] Receiving all data: 45B
+[x] Receiving all data: 66B
+[x] Receiving all data: 133B
+[*] Process '/work/exp2a/challenges/06_ret2libc3/ret2libc3' stopped with exit code -11 (SIGSEGV) (pid 7602)
+[+] Receiving all data: Done (133B)
+PWNED
+uid=0(root) gid=0(root) groups=0(root)
+/work/exp2a/exploits
+qemu: uncaught target signal 11 (Segmentation fault) - core dumped
+
