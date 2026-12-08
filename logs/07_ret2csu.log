@@ -1,0 +1,19 @@
+[x] Starting local process '/work/exp2a/challenges/07_medium_ret2csu/level5'
+[+] Starting local process '/work/exp2a/challenges/07_medium_ret2csu/level5': pid 7611
+[*] stage 1 payload length = 0x108
+[*] write@libc = 0x7fffff6a5940
+[*] libc base  = 0x7fffff591000
+[*] system     = 0x7fffff5e1d00
+[*] '/bin/sh'  = 0x7fffff769678
+[*] stage 2 payload length = 0xa8
+[x] Receiving all data
+[x] Receiving all data: 0B
+[x] Receiving all data: 6B
+[x] Receiving all data: 45B
+[x] Receiving all data: 66B
+[+] Receiving all data: Done (66B)
+[*] Stopped process '/work/exp2a/challenges/07_medium_ret2csu/level5' (pid 7611)
+PWNED
+uid=0(root) gid=0(root) groups=0(root)
+/work/exp2a/exploits
+
