@@ -1,0 +1,11 @@
+[*] method      dynelf
+[*] libc        0x40845000
+[*] system      0x4088d180
+[*] time        0.02s
+sh$ id
+uid=0(root) gid=0(root) groups=0(root)
+sh$ whoami
+root
+sh$ pwd
+/work/exp2a
+[+] shell obtained, 3 commands executed; target exit status -11
