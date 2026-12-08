@@ -1,0 +1,4 @@
+[*] method      classic
+[*] shellcode   44 bytes
+[*] buf2        0x804a080
+[-] target died with signal 11: buf2 is not executable on this kernel
