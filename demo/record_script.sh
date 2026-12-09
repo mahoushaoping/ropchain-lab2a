@@ -8,7 +8,7 @@
 export PWNLIB_NOTERM=1 TERM=xterm
 cd "$(dirname "$0")/.." || exit 1
 
-card () { echo "@@CARD $1"; sleep 2.6; }
+card () { echo "@@CARD $1"; sleep 3.2; }          # 标题页停留 3.2 秒
 
 checksec_of () {                     # protection lines of one binary
     checksec --file="$1" 2>&1 | grep -E "Arch|RELRO|Stack:|NX|PIE" | sed 's/^ *//'   # checksec logs to stderr
@@ -19,10 +19,10 @@ run () {                             # run <card> <binary> <script> [method]
     echo "\$ checksec ${2#challenges/}"
     checksec_of "challenges/$2"
     echo
-    sleep 0.6
+    sleep 1.5                            # 让 checksec 的结果停留一会
     echo "\$ python3 exploits/${3}.py --demo${4:+ --method $4}"
     python3 "exploits/${3}.py" --demo ${4:+--method "$4"}
-    sleep 0.5
+    sleep 3.5                            # 这一段最后的画面停留 3.5 秒
 }
 
 card 00

@@ -29,7 +29,7 @@ import imageio_ffmpeg
 
 COLS, ROWS = 110, 32
 FPS = 10
-MAX_LINES_PER_FRAME = 3          # slows down bursts so that they can be read
+MAX_LINES_PER_FRAME = 2          # slows down bursts so that they can be read
 TAIL = 1.5                       # seconds to keep the last frame
 
 CARDS = {
